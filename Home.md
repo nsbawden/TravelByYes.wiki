@@ -3,7 +3,7 @@ loosly based on Abrahm-Hicks and other self improvement processes
 
 ## Toolkit created during the great *Travel By Yes* adventure.
 
-These particular tools were all created while sitting in the Travel By Yes RV near Lake Menawa @ Omaha Nebraska for two weeks while the rest of the crew scouted the surroundings by bike and foot, held play workshops (before Play Church was invented), and did odd jobs to make money to live on.
+These particular tools were all created while sitting in the Travel By Yes RV near Lake Menawa @ Omaha Nebraska for two weeks while the rest of the crew scouted the surroundings by bike and foot, held play workshops (before Play Church was invented), and did odd jobs to make money for extras.
 
 The original focus wheel and wheel software was created by Nathan at *The Bath House* in Bath Maine just prior to the *Travel By Yes* launch and while playing lots of socker inside a glass enclosed room (never did break a window!) and watching copious amounts of *Bones* episodes, with and without Darcy.
 
