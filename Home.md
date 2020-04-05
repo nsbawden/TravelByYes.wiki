@@ -1,4 +1,4 @@
-# Travel By Yes Tools
+# Travel By Yes Tools &copy; 2020 Playnexus.com
 loosly based on Abrahm-Hicks and other self improvement processes
 
 ## Toolkit created during the great *Travel By Yes* adventure.
