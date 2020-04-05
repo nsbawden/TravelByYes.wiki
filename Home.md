@@ -8,7 +8,7 @@ The gears are the one's Greg drew by hand and then Photoshopped while the RV was
 
 ### Tools
 
-- 1 ![Focus Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/focus-wheel.html)
-- 2 ![YES! Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/yes-wheel.html)
-- 3 ![Ho'oponopono Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/hopo-wheel.html)
+- 1 [Focus Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/focus-wheel.html)
+- 2 [YES! Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/yes-wheel.html)
+- 3 [Ho'oponopono Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/hopo-wheel.html)
 
