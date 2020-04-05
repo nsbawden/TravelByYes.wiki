@@ -19,4 +19,4 @@ The gears are the one's Greg drew by hand and then Photoshopped while the RV was
 
 https://nsbawden.github.io/TravelByYes/www/travelbyyes/Newhome%20-%20Travel%20by%20yes.htm 
 
-... yes I know, the links don't work. This is just the old homepage (without moving clouds) preserved for posterity! Travelbyyes.com no longer exists ... but the facebook group still does! [Travel By Yes on Facebook](https://nsbawden.github.io/TravelByYes/www/travelbyyes/Newhome%20-%20Travel%20by%20yes.htm)
+... yes I know, the links don't work. This is just the old homepage (without moving clouds) preserved for posterity! Travelbyyes.com no longer exists ... but the facebook group still does! [Travel By Yes on Facebook](https://www.facebook.com/travelbyyes)
