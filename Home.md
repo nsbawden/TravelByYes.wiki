@@ -1,4 +1,5 @@
 # Travel By Yes Tools
+loosly based on Abrahm-Hicks and other self improvement processes
 
 ## Toolkit created during the great *Travel By Yes* adventure.
 
