@@ -15,3 +15,8 @@ The gears are the one's Greg drew by hand and then Photoshopped while the RV was
 2. [YES! Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/yes-wheel.html)
 3. [Ho'oponopono Wheel](https://nsbawden.github.io/TravelByYes/www/focuswheel/hopo-wheel.html)
 
+### Old Travel By Yes homepage
+
+https://nsbawden.github.io/TravelByYes/www/travelbyyes/Newhome%20-%20Travel%20by%20yes.htm 
+
+... yes I know, the links don't work. This is just the old homepage (without moving clouds) preserved for posterity!
